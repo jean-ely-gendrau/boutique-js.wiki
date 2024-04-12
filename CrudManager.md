@@ -1,6 +1,10 @@
 # CrudManager
 
-1. __construct()
+La class CrudManager gérait toutes les requêtes à la base de données CRUD. Si aucune des méthodes proposée ne vous convient créer simplement la vôtre à l'intérieur, vous avez les méthodes statices pour créer la chaîne SQL de la requête.
+
+## Méthode de la class CrudManager
+
+### __construct()
 
 Cette méthode prend 2 paramètres obligatoires et un optionnel
 
@@ -20,7 +24,7 @@ Cette méthode prend 2 paramètres obligatoires et un optionnel
         $this->_dbConnect = $this->linkConnect();
     }
 ```
-2. getConnectBdd()
+### getConnectBdd()
 
 Cette méthode peut-être appeler pour retourner un objet de connexion PDO afin de crée de nouvelle requêtes personnaliser à la base de données auquel la class CrudManager ne peut répondre.
 
@@ -31,7 +35,7 @@ Cette méthode peut-être appeler pour retourner un objet de connexion PDO afin 
     }
 ```
 
-3. getByLike()
+### getByLike()
 
 La méthode getByLike est juste un exemple. Si le commentaire est rouge, c'est simplement dû à un addon ou la configuration de l'IDE (vs code)
 
@@ -42,7 +46,7 @@ public function getByLike(mixed $search, string $columnLike): array
     }
 ```
 
-4. getById()
+### getById()
 
 Cette méthode prend un paramètre obligatoire, elle permet d'aller chercher un élément dans la base de données selon l'id.
 
