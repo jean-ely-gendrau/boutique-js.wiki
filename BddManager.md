@@ -31,7 +31,7 @@ if($req->execute($search)){
 ```
 ### Détail des méthods de la class
 
-1. __construct()
+#### __construct()
 
 Cette méthode prend un paramètre qui peut être omis, le paramètre config devra être un objet json de ce type
 ```json
@@ -70,7 +70,7 @@ Cette méthode prend un paramètre qui peut être omis, le paramètre config dev
   }
 ```
 
-2. linkConnect()
+#### linkConnect()
 
 - Cette méthode retourne une instance de la class de connexion PDO
 - Cela permet d'exécuter de communiquer à la base de données
@@ -83,7 +83,7 @@ Cette méthode prend un paramètre qui peut être omis, le paramètre config dev
   }
 ```
 
-3. connect()
+#### connect()
 
 Cette méthode instancie l'objet PHP PDO avec les propriétés définies par notre objet BddManager
 
