@@ -64,7 +64,7 @@ peu être que l'on pourrait ajouter un switch à l'intérieur avec une valeur tr
     public function getById(string $id): object
 ```
 
-5. getAll()
+### getAll()
 
 Cette méthode prend un paramètre optionnel, elle permet de récupérer tous les résultats de la table instancié par le constructeur.
 
@@ -80,7 +80,7 @@ Cette méthode prend un paramètre optionnel, elle permet de récupérer tous le
  public function getAll(?array $select = null): array
 ```
 
-6. getByEmail()
+### getByEmail()
 
 Cette méthode prend un paramètre obligatoire, elle permet de retourner les résultats par rapport au mail de l'utilisateur.
 
@@ -91,7 +91,7 @@ Cette méthode prend un paramètre obligatoire, elle permet de retourner les ré
  public function getByEmail(string $email): object
 ```
 
-7. create()
+### create()
 
 Cette méthode prend deux paramètres obligatoires, elle permet de créer un enregistrement sur la table initialisé par le constructeur.
 
@@ -103,7 +103,7 @@ Cette méthode prend deux paramètres obligatoires, elle permet de créer un enr
   public function create(object $objectClass, array $param): void
 ```
 
-7. update()
+### update()
 
 Cette méthode prend deux paramètres obligatoires, elle permet de modifier un enregistrement sur la table initialisé par le constructeur.
 
@@ -124,7 +124,7 @@ peu être que l'on pourrait ajouter un switch à l'intérieur avec une valeur tr
   public function update(object $objectClass, array $param): void
 ```
 
-7. delete()
+### delete()
 
 Cette méthode prend deux paramètres obligatoires, elle permet de supprimer un enregistrement sur la table initialisé par le constructeur.
 
