@@ -113,12 +113,33 @@ Cette méthode prend deux paramètres obligatoires, elle permet de modifier un e
       dans la bdd exemple avec id_product obligatoire pour la mise à jour
       ['id_product','name','description','price','quantity','images'])
 
-> [!WARNING]
-> Cette méthode est à modifier pour réponde à l'implémentation du NATURAL JOIN 
+> [!TIP]
+> Cette méthode permet maintenant de faire la mise à jour de n'importe quelle table
 
-Il faudra certainement modifier les paramètres transmis pour s'adapter ce que l'on souhaite 
-mettre à jour dans la base de données, id_user,id_product,id_order,id_catagory
-peu être que l'on pourrait ajouter un switch à l'intérieur avec une valeur transmise en paramètre pour faire le choix.
+Voici une implémentation de la méthode 👍 
+
+Pour l'exemple j'ai stocké les valeurs à mettre à jour dans un tableau $data, ces données proviennent certainement d'un formulaire et devront faire l'objet de vérification avant l'insertion dans la base de données.
+
+Ensuite nous instancions la class Model de données User avec le tableau de données afin d'hydrater notre classe avant d'utilisé la méthode update du CrudManager.
+
+La méthode update prend deux paramètres : 
+1. un objet hydratait des données à mettre à jour.
+2. Un tableau des paramètres qui doivent être mis à jour en BDD
+
+> [!WARNING]
+> Le premier élément du tableau doit être la clé mappée au champ de mise à jour, exemple : id, id_user, id_order, ....
+
+```php
+    $data['id_user'] = 1;
+    $data['full_name'] = "test name";
+    $data['email'] = "testmail@test.com";
+    $data['password'] = "testpass";
+    $data['birthday'] = "2020-04-18";
+    $data['adress'] = "83000";
+
+    $user = new Users($data);
+    $this->testInit->update($user, ['id_user', 'full_name', 'email', 'password', 'birthday', 'adress']);
+```
 
 ```php
   public function update(object $objectClass, array $param): void
