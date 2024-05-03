@@ -55,8 +55,8 @@ Le développement de ce site web et de sa version web mobile représente un déf
 
 ### Les points nécessitant une amélioration rapide:
 
+- [x] Tests et Débogage
 - [x] Sécurité Renforcée
-- [ ] Optimisation des Performances
-- [ ] Gestion de Contenu
-- [ ] Tests et Débogage
-- [ ] Contenu Dynamique
+- [x] Gestion de Contenu
+- [x] Contenu Dynamique
+- [x] Optimisation des Performances
