@@ -10,11 +10,11 @@ Le projet *TeaCoffee* vise à créer une plateforme en ligne dédiée à l'unive
 
 ## Équipe :
 
-📦 **[Jean-Ely Gendrau](https://github.com/jean-ely-gendrau)** : Développeur Backend/Frontend
-📦 **[Angel Putz](https://github.com/angel-putz)** : Développeur Backend/Frontend
-📦 **[Alexandre Detroy](https://github.com/Alexandre2383)** : Développeur Backend
-📦 **[Esteban Bare](https://github.com/Estebanx55)** : Développeur Backend/Frontend
-📦 **[Jean-Philippe Douzou](https://github.com/Douzjp)** : Développeur Backend/Frontend
+- 📦 **[Jean-Ely Gendrau](https://github.com/jean-ely-gendrau)** : Développeur Backend/Frontend
+- 📦 **[Angel Putz](https://github.com/angel-putz)** : Développeur Backend/Frontend
+- 📦 **[Alexandre Detroy](https://github.com/Alexandre2383)** : Développeur Backend
+- 📦 **[Esteban Bare](https://github.com/Estebanx55)** : Développeur Backend/Frontend
+- 📦 **[Jean-Philippe Douzou](https://github.com/Douzjp)** : Développeur Backend/Frontend
 
 ## Description du Projet :
 
