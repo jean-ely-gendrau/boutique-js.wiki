@@ -10,11 +10,11 @@ Le projet *TeaCoffee* vise à créer une plateforme en ligne dédiée à l'unive
 
 ## Équipe :
 
-- **[Jean-Ely Gendrau](https://github.com/jean-ely-gendrau)** : Développeur Backend/Frontend
-- **[Angel Putz](https://github.com/angel-putz)** : Développeur Backend/Frontend
-- **[Alexandre Detroy](https://github.com/Alexandre2383)** : Développeur Backend
-- **[Esteban Bare](https://github.com/Estebanx55)** : Développeur Backend/Frontend
-- **[Jean-Philippe Douzou](https://github.com/Douzjp)** : Développeur Backend/Frontend
+📦 **[Jean-Ely Gendrau](https://github.com/jean-ely-gendrau)** : Développeur Backend/Frontend
+📦 **[Angel Putz](https://github.com/angel-putz)** : Développeur Backend/Frontend
+📦 **[Alexandre Detroy](https://github.com/Alexandre2383)** : Développeur Backend
+📦 **[Esteban Bare](https://github.com/Estebanx55)** : Développeur Backend/Frontend
+📦 **[Jean-Philippe Douzou](https://github.com/Douzjp)** : Développeur Backend/Frontend
 
 ## Description du Projet :
 
@@ -34,14 +34,14 @@ L'objectif ultime est de créer une plateforme web dynamique et conviviale, offr
 
 Le site offrira les fonctionnalités suivantes :
 
-- **Interface Utilisateur Intuitive** : Une interface conviviale et intuitive pour une navigation aisée.
-- **Compatibilité Multiplateforme** : Une conception responsive pour une expérience utilisateur optimale sur les appareils mobiles, tablettes et ordinateurs de bureau.
-- **Gestion des Utilisateurs** : Système d'inscription, de connexion et de gestion des profils utilisateurs.
-- **Contenu Dynamique** : Affichage dynamique du contenu en fonction des interactions utilisateur.
-- **Gestion de Contenu** : Interface d'administration pour la gestion et la mise à jour du contenu du site.
-- **Sécurité Renforcée** : Implémentation de mesures de sécurité robustes pour protéger les données sensibles et prévenir les vulnérabilités.
-- **Optimisation des Performances** : Optimisation du chargement des pages et des performances globales du site.
-- **Tests et Débogage** : Tests rigoureux et débogage pour assurer la qualité et la fiabilité du produit final.
+- 🖥️  **Interface Utilisateur Intuitive** : Une interface conviviale et intuitive pour une navigation aisée.
+- 📱  **Compatibilité Multiplateforme** : Une conception responsive pour une expérience utilisateur optimale sur les appareils mobiles, tablettes et - ordinateurs de bureau.
+- 👤   **Gestion des Utilisateurs** : Système d'inscription, de connexion et de gestion des profils utilisateurs.
+- 🚀  **Contenu Dynamique** : Affichage dynamique du contenu en fonction des interactions utilisateur.
+- 💻   **Gestion de Contenu** : Interface d'administration pour la gestion et la mise à jour du contenu du site.
+- 🔐  **Sécurité Renforcée** : Implémentation de mesures de sécurité robustes pour protéger les données sensibles et prévenir les vulnérabilités.
+- 🚀 **Optimisation des Performances** : Optimisation du chargement des pages et des performances globales du site.
+- 🧪  **Tests et Débogage** : Tests rigoureux et débogage pour assurer la qualité et la fiabilité du produit final.
 
 ## Calendrier Prévisionnel :
 
