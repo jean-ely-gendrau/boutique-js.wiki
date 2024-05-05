@@ -12,8 +12,10 @@ protected $params = [];
 protected $seoConfig;
 ```
 La proriété params est un tableau de valeur passé en paramètre des méthodes addParams, getParams et addSession.
-La proriété seoConfig est une valeur mixe utilisé dans de la cadre de la configuration CEO
+La proriété seoConfig est une valeur mixe utilisé dans de la cadre de la configuration CEO.
+
 ***
+
 ## Méthode de la classe Render
 
 ### __contruct()
@@ -32,10 +34,12 @@ public function __construct()
 * `$this->addParams('rendering', );` dans le constructeur de la classe `Render` ajoute l'instance d'objet de la classe `Render` elle-même au tableau `` avec la clé `'rendering'`. Cela permet d'accéder à l'objet dans le processus de rendu du modèle en utilisant la clé `'rendering'`.
 
 * `parent::__construct();` dans le constructeur de la classe `Render` appelle le constructeur de la classe parente (`SessionManager` dans ce cas). Cela permet à la classe `Render` d'hériter et d'utiliser les status de session, définie dans le constructeur de la classe parente.
-***
-## Méthode render
 
-### render()
+***
+
+### Méthode render
+
+#### render()
 
 ```php
 public function render($template, ...$arguments)
@@ -74,11 +78,13 @@ La méthode render prends en paramètre le nom du template à afficher `$templat
 
 2. Elle récupère, fusionne les données SEO avec le tableau d'arguments `array_merge($arguments[0], $this->params)` et les extraits dans des variables utilisables dans le template `extract(array_merge($arguments[0], $this->params));`.
 
-3. Ensuite l'ensemble des éléments et le template sélectionné sont inclus dans l'ordre d'affichage `require_once __DIR__ . '/../../element/header.php';`
+3. Ensuite l'ensemble des éléments et le template sélectionné sont inclus dans l'ordre d'affichage `require_once __DIR__ . '/../../element/header.php';`.
 
 4. Le contenu mis en mémoire est enfin récupèrer et en la mémoire tampon est effacée `$content = ob_get_clean();` puis le rendu final du template `$content` est retourné.
 
-### defaultRender()
+***
+
+#### defaultRender()
 
 ```php
 public function defaultRender($template)
@@ -114,6 +120,23 @@ public function defaultRender($template)
 La méthode defaultRender prends en paramètre le nom du template à afficher `$template` et retourne le contenu final du template `$content` de manière similaire à la méthode `render` mais sans utiliser de controller.
 
 ***
+
+#### addParams()
+
+```php
+public function addParams(mixed $values, mixed $params = null)
+    {
+        if (is_array($values)) {
+            foreach ($values as $key => $value) {
+                $this->params[$key] = $value;
+            }
+        } else {
+            $this->params[$values] = $params;
+        }
+    }
+```
+
+
 ## Instanciation
 
 La classe Render est instancié uniquement dans l’index.php
