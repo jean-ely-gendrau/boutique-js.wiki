@@ -113,4 +113,5 @@ docker compose down --volumes
 ```
 Cela supprime les volumes créés.
 
-Attention : si vous avez effectué des enregistrements en base de données, vous devrez sauvegarder vos données. Sinon, lors de la création du nouveau conteneur Docker, vous reviendrez à l'état initial.
+> [!CAUTION]
+> Attention : si vous avez effectué des enregistrements en base de données, vous devrez sauvegarder vos données. Sinon, lors de la création du nouveau > conteneur Docker, vous reviendrez à l'état initial.
