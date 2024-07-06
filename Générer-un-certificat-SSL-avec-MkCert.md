@@ -83,7 +83,7 @@ Actuellement, notre serveur ne présente aucun certificat valide, ce qui entraî
   docker compose up --build --wait -d
  ```
 
-### Félicitation
+## Félicitation
 ![secure-ssl-teacoffee](https://github.com/jean-ely-gendrau/boutique-js/assets/150784008/aec9a956-0be6-4516-9fd4-fe118f9e80c4)
 
-### Une fois ces étapes complétées, notre environnement de développement sera correctement configuré pour utiliser HTTPS, améliorant ainsi la sécurité et la conformité avec les futures configurations de production.
+## Une fois ces étapes complétées, notre environnement de développement sera correctement configuré pour utiliser HTTPS, améliorant ainsi la sécurité et la conformité avec les futures configurations de production.
