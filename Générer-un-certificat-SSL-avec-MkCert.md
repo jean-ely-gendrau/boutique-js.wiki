@@ -7,7 +7,7 @@ Actuellement, notre serveur ne présente aucun certificat valide, ce qui entraî
 ![mkcert-ssl-err_cert_authority_invalid](https://github.com/jean-ely-gendrau/boutique-js/assets/150784008/f4a25b56-acd7-4c0c-b22c-6027a1bda0ae)
 
 
-## Tâches à effectuer : 
+### Tâches à effectuer : 
 1. 🏷️ **Générer un certificat SSL avec MkCert :**
  - Chaque utilisateur doit [installer MkCert ](https://github.com/FiloSottile/mkcert?source=post_page-----469036775818--------------------------------) 
     sur sa machine et exécuter les commandes suivante pour générer le certificat :
@@ -25,7 +25,7 @@ Actuellement, notre serveur ne présente aucun certificat valide, ce qui entraî
   The local CA is already installed in Java's trust store! 👍
  ```
 
- ### 🔧 Cette commande va créer un certificats de développement fiables localement :
+ 🔧 Cette commande va créer un certificats de développement fiables localement :
 
 >[!Important]
 >Le nom de domaine `teacoffee.dock` et le domaine wildcar  `*.teacoffee.dock` ne peuvent être renommé sans modifier la 
@@ -83,7 +83,7 @@ Actuellement, notre serveur ne présente aucun certificat valide, ce qui entraî
   docker compose up --build --wait -d
  ```
 
-## Félicitation
+**Félicitation**
 ![secure-ssl-teacoffee](https://github.com/jean-ely-gendrau/boutique-js/assets/150784008/aec9a956-0be6-4516-9fd4-fe118f9e80c4)
 
-## Une fois ces étapes complétées, notre environnement de développement sera correctement configuré pour utiliser HTTPS, améliorant ainsi la sécurité et la conformité avec les futures configurations de production.
+Une fois ces étapes complétées, notre environnement de développement sera correctement configuré pour utiliser HTTPS, améliorant ainsi la sécurité et la conformité avec les futures configurations de production.
