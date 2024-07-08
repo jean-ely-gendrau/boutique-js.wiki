@@ -71,6 +71,8 @@ Actuellement, notre serveur ne présente aucun certificat valide, ce qui entraî
 
 2. 🔄 **Rediriger les requêtes vers la boucle locale :**
  - Chaque utilisateur doit ajouter les entrées suivantes dans le fichier `hosts` pour rediriger les requêtes `*.teacoffee.dock` vers la boucle locale :
+ >[!TIP]
+ >Le fichiers `hosts` ce trouve dans C:/Windows/System32/drivers/etc/hosts , il dois être modifié en mode administrateur !
  ```bash
   127.0.0.1    teacoffee.dock
   127.0.0.1    jwt.teacoffee.dock
