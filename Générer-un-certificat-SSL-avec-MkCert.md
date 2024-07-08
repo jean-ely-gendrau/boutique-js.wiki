@@ -31,7 +31,7 @@ Actuellement, notre serveur ne présente aucun certificat valide, ce qui entraî
 >Le nom de domaine `teacoffee.dock` et le domaine wildcar  `*.teacoffee.dock` ne peuvent être renommé sans modifier la 
 >🏷️ Config `default.conf`
  ```bash
-  cd backend-php/docker-data/ssl
+  cd ./docker-data/ssl
   mkcert -key-file key.pem -cert-file cert.pem teacoffee.dock *.teacoffee.dock
  ```
      
