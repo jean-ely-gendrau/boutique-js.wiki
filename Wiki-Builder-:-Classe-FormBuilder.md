@@ -58,3 +58,106 @@ $formBuilder->setIdForm('example-form')
             ->addElementAction('submit', 'submit-btn', 'Envoyer', ['class' => 'btn-class']);
 
 echo $formBuilder->render();
+
+## Détails des paramètres
+
+### Méthodes de `AbstractFormBuilder`
+
+- **setIdForm**
+  - **Paramètre**: `string $id_form`
+  - **Description**: Définit l'attribut ID de la balise `form`.
+  - **Retour**: `AbstractFormBuilder`
+
+- **setNameForm**
+  - **Paramètre**: `string $name_form`
+  - **Description**: Définit l'attribut name de la balise `form`.
+  - **Retour**: `AbstractFormBuilder`
+
+- **setClassForm**
+  - **Paramètre**: `string $class_form`
+  - **Description**: Définit l'attribut class de la balise `form`.
+  - **Retour**: `AbstractFormBuilder`
+
+- **setClassActionGroup**
+  - **Paramètre**: `string $class_action_group`
+  - **Description**: Définit l'attribut class de la div contenant les éléments d'action (boutons/liens).
+  - **Retour**: `AbstractFormBuilder`
+
+- **setMethod**
+  - **Paramètre**: `string $method`
+  - **Description**: Définit l'attribut method de la balise `form`.
+  - **Retour**: `AbstractFormBuilder`
+
+- **setAction**
+  - **Paramètre**: `string $action`
+  - **Description**: Définit l'attribut action de la balise `form`.
+  - **Retour**: `AbstractFormBuilder`
+
+- **addAttributesForm**
+  - **Paramètre**: `array $attributesForm`
+  - **Description**: Ajoute des attributs à la balise `form`.
+  - **Retour**: `AbstractFormBuilder`
+
+- **addElementAction**
+  - **Paramètres**:
+    - `string $type`: Type d'élément (button, link, etc.).
+    - `string $id`: ID de l'élément.
+    - `string $name`: Nom de l'élément.
+    - `array $options`: Options de l'élément.
+  - **Description**: Ajoute un bouton ou un lien au formulaire.
+  - **Retour**: `AbstractFormBuilder`
+
+- **addField**
+  - **Paramètres**:
+    - `string $type`: Type de champ (text, password, email, etc.).
+    - `string $name`: Nom du champ.
+    - `array $options`: Options du champ.
+  - **Description**: Ajoute un champ au formulaire.
+  - **Retour**: `AbstractFormBuilder`
+
+- **render**
+  - **Description**: Méthode abstraite pour le rendu du formulaire.
+  - **Retour**: `string`
+
+- **generateValidationScript**
+  - **Paramètre**: `string $fieldName`
+  - **Description**: Génère le script de validation JavaScript pour un champ donné.
+  - **Retour**: `array|object`
+
+### Méthodes de `FormBuilder`
+
+- **__construct**
+  - **Description**: Définit la méthode du formulaire à `POST`.
+
+- **render**
+  - **Description**: Affiche le formulaire sur la page.
+  - **Retour**: `string`
+
+- **renderField**
+  - **Paramètre**: `array $field`
+  - **Description**: Affiche un champ du formulaire.
+  - **Retour**: `string`
+
+- **renderElementAction**
+  - **Paramètre**: `array $elementAction`
+  - **Description**: Affiche un bouton ou un lien du formulaire.
+  - **Retour**: `string`
+
+- **addSelectedOption**
+  - **Paramètres**:
+    - `array $optionsList`: Liste des options.
+    - `array $optionSelectKey`: Clés des options.
+    - `bool $optionsMulti`: Indique si c'est une sélection multiple.
+    - `bool|string $isSelectedOption`: Option sélectionnée par défaut.
+  - **Description**: Crée une liste d'options pour un élément select.
+  - **Retour**: `string`
+
+- **addValidationScript**
+  - **Paramètre**: `mixed $script`
+  - **Description**: Ajoute des règles de validation pour un champ.
+  - **Retour**: `void`
+
+- **setValidatorJS**
+  - **Paramètre**: `ValidatorJS $validator`
+  - **Description**: Définit une instance de ValidatorJS.
+  - **Retour**: `void`
