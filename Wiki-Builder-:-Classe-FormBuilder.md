@@ -59,6 +59,8 @@ $formBuilder->setIdForm('example-form')
 
 echo $formBuilder->render();
 
+```
+
 ## Détails des paramètres
 
 ### Méthodes de `AbstractFormBuilder`
