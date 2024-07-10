@@ -1,4 +1,4 @@
-# Wiki: Utilisation des Classes AbstractFormBuilder et FormBuilder
+# Wiki Builder: Utilisation des Classes AbstractFormBuilder
 
 ## Introduction
 
