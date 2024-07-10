@@ -1,4 +1,4 @@
-# FormBuilder
+# Wiki: Utilisation de la Classe FormBuilder
 
 Cette classe permet de générer des formulaires dynamiques en PHP.
 
