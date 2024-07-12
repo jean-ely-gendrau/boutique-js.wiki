@@ -1,3 +1,8 @@
+TeaCoffee : Projet de formation - **[La Plateforme](https://laplateforme.io/)**
+
+**_Développement d'un Site Web et Web Mobile Responsive en PHP et JavaScript_**
+
+![TeaCoffee](https://jean-ely-gendrau.students-laplateforme.io/boutique-js/BoutiqueJs.png)
 
 ## Introduction :
 
