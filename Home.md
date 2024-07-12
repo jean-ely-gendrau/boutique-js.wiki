@@ -52,6 +52,7 @@ Le site offrira les fonctionnalités suivantes :
 Le site offrira les fonctionnalités suivantes :
 - 🚀 **Optimisation des Performances** : Optimisation du chargement des pages et des performances globales du site.
 - 🧪  **Tests et Débogage** : Tests rigoureux et débogage pour assurer la qualité et la fiabilité du produit final.
+- ⭐  **Notation et Commentaire** : Possibilité pour les utilisateurs de noter et de commenter les produits commandés.
 
 ## Calendrier Prévisionnel :
 
@@ -65,7 +66,6 @@ Le développement de ce site web et de sa version web mobile représente un déf
 
 ### Les points nécessitant une amélioration rapide:
 
-- [x] Tests et Débogage
 - [ ] Sécurité Renforcée
 - [ ] Interface Utilisateur Intuitive
 - [ ] Gestion des Utilisateurs
@@ -73,4 +73,6 @@ Le développement de ce site web et de sa version web mobile représente un déf
 - [ ] Contenu Dynamique
 - [ ] Système de Paiement
 - [ ] Compatibilité Multiplateforme
+- [X] Notation et Commentaire
+- [x] Tests et Débogage
 - [x] Optimisation des Performances
